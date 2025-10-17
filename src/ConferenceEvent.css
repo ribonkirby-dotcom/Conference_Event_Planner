@@ -36,7 +36,7 @@
   .text h1{
     width: 900px;
     font-size: 40px;
-    background-color: #133b6a;
+    background-color: #0d7427;
     color: white;
     width:990px;
     height: 70px;
@@ -188,8 +188,8 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background-color: #5291D9;
-    color: black;
+    background-color: #22c272;
+    color: rgb(248, 245, 245);
     border: none;
     width: 10px;
     height: 30px;
@@ -197,11 +197,11 @@
     cursor: pointer;
   }
   .btn-warning {
-    background-color: #52D7D9;
+    background-color: #8b9b9b;
    display: flex;
    align-items: center;
    justify-content: center;
-    color: black;
+    color: rgb(247, 242, 242);
     width: 10px;
     height: 30px;
     border: none;
@@ -253,7 +253,7 @@
     justify-content: space-between;
     align-items: center;
     padding: 20px 20px;
-    background-color:#133b6a;
+    background-color:#515863;
     color: white;
     width: 100vw;
   }
@@ -292,7 +292,7 @@
   }
   .details_button {
     padding: 8px 16px;
-    background-color: #EFC16B;
+    background-color: #f3f7f8;
     color: black;
     /* border: 1px solid white; */
     font-size: 20px;
@@ -319,7 +319,7 @@
         justify-content: center;
         align-items: center;
         padding: 20px 20px;
-        background-color: #133b6a;
+        background-color: #2d67a1;
         color: white;
         width: 100vw;
     }
